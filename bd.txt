@@ -1,3 +1,4 @@
+название БД (fixx)
 
 CREATE TABLE Users (
     Id INT IDENTITY(1,1) PRIMARY KEY,
